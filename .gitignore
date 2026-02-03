@@ -1,0 +1,11 @@
+# Compiled binaries
+proxy
+proxy_http
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+bin/
